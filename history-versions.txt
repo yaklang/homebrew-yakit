@@ -84,3 +84,4 @@
 1.4.9-1120|2026-11-20|github-auto-update
 1.4.9-1127|2026-11-27|github-auto-update
 1.4.9-1204|2026-12-04|github-auto-update
+1.4.9-1212|2026-12-12|github-auto-update
